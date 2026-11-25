@@ -1,0 +1,14 @@
+{
+  "name": "toca-de-aluguel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portal imobiliário Toca de Aluguel — build estático Tailwind CSS v4",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./assets/styles.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./assets/styles.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}

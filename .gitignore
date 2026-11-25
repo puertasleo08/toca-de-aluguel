@@ -2,3 +2,10 @@
 *.pyc
 _shots/
 _nw_payload.html
+node_modules/
+tools/blog_corpus/
+tools/corpus/
+tools/serp/
+tools/dados/*.json
+.env
+.env.*

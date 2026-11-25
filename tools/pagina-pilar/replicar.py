@@ -1,4 +1,5 @@
 """Aplica a estrutura do piloto apartamentos-curitiba.html a outra página pilar."""
+import json
 import re
 from pathlib import Path
 from urllib.parse import quote
@@ -20,9 +21,19 @@ WA_PULSO = "animate-[brilho-whatsapp_2.8s_ease-in-out_infinite] motion-reduce:an
 LINK = f"inline-flex min-h-10 items-center font-semibold text-blue-950 underline decoration-brand-orange/40 underline-offset-4 hover:text-brand-orange {FOCO}"
 H2 = "text-2xl font-extrabold tracking-[-0.03em] text-blue-950 sm:text-3xl"
 
-CSS = PILOTO[PILOTO.index("      @keyframes crescer {"):PILOTO.index("      details > summary::-webkit-details-marker {")]
 i_js = PILOTO.index('    <script>\n      (() => {\n        const lista = document.getElementById("lista-apartamentos");')
 JS = PILOTO[i_js:PILOTO.index("    </script>\n", i_js) + len("    </script>\n")]
+AUTOR_BOX = re.search(r'            <section id="sobre-autor-box".*?</section>\n', PILOTO, re.S).group(0)
+BYLINE = re.search(r'              <div class="mb-3 flex flex-wrap items-center.*?</div>\n', PILOTO, re.S).group(0)
+AUTOR_PERSON = {
+    "@type": "Person",
+    "@id": "https://www.tocadealuguel.com.br/#author-leonardo-puertas",
+    "name": "Leonardo Puertas",
+    "jobTitle": "Fundador e Pesquisador de Mercado Imobiliário",
+    "url": "https://www.tocadealuguel.com.br/sobre-o-autor",
+    "sameAs": ["https://www.linkedin.com/in/leonardo-puertas-033545444/"],
+    "worksFor": {"@id": "https://www.tocadealuguel.com.br/#organization"},
+}
 
 
 def wa(texto):
@@ -299,8 +310,40 @@ def aplicar(arquivo, cfg):
     t = pg.trocar
     tr = pg.trocar_re
 
-    # CSS e layout do topo
-    t("      details > summary::-webkit-details-marker {", CSS + "      details > summary::-webkit-details-marker {")
+    # CSS estático, youtube-nocookie e layout do topo
+    pg.s, _ = re.subn(
+        r'<script[^>]*tailwindcss[^>]*>\s*</script>\s*<style[^>]*type=["\']text/tailwindcss["\'][^>]*>.*?</style>',
+        '<link rel="stylesheet" href="./assets/styles.css" />',
+        pg.s,
+        flags=re.S,
+    )
+    pg.s = pg.s.replace("https://www.youtube.com/embed/", "https://www.youtube-nocookie.com/embed/")
+    if 'href="#metodologia-fontes"' not in pg.s:
+        pg.s = re.sub(
+            r'(<p\s+class=")mb-4( text-xs font-semibold uppercase tracking-\[0\.18em\] text-brand-orange"\s*>.*?</p>\n)',
+            r'\g<1>mb-1\g<2>' + BYLINE,
+            pg.s,
+            count=1,
+            flags=re.S,
+        )
+    if 'id="sobre-autor-box"' not in pg.s:
+        pg.s = re.sub(
+            r'([ \t]*<section\b[^>]*aria-labelledby="conclusao-heading")',
+            AUTOR_BOX + "\n" + r"\1",
+            pg.s,
+            count=1,
+        )
+    if 'id="author-leonardo-puertas"' not in pg.s:
+        m_ld = re.search(r'(<script type="application/ld\+json">\s*)(.*?)(\s*</script>)', pg.s, re.S)
+        if m_ld:
+            ld = json.loads(m_ld.group(2))
+            if not any(n.get("@id") == AUTOR_PERSON["@id"] for n in ld["@graph"]):
+                ld["@graph"].insert(2, AUTOR_PERSON)
+            for n in ld["@graph"]:
+                if n.get("@type") == "Article":
+                    n["author"] = {"@id": AUTOR_PERSON["@id"]}
+            pg.s = pg.s[:m_ld.start(2)] + json.dumps(ld, ensure_ascii=False, indent=2) + pg.s[m_ld.end(2):]
+    pg.s = re.sub(r"<footer\b.*?</footer>", lambda fm: re.sub(r"<h2([^>]*)>(.*?)</h2>", r"<p\1>\2</p>", fm.group(0), flags=re.S), pg.s, flags=re.S)
     t('<article class="space-y-12 lg:col-span-8">', '<article class="min-w-0 space-y-12 lg:col-span-8">')
     t('class="relative mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8"', 'class="relative mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-14 lg:px-8"')
     t('class="mb-8 text-xs text-slate-500"', 'class="mb-5 text-xs text-slate-500 sm:mb-8"')
@@ -311,6 +354,7 @@ def aplicar(arquivo, cfg):
 
     # Indicadores + filtros rápidos depois da introdução
     atalhos = "".join(f'\n                  <a href="{h}"{f" data-atalho={chr(34)}{d}{chr(34)}" if d else ""} class="{CHIP}">{txt}</a>' for d, h, txt in cfg["atalhos"])
+    atalhos += f'\n                  <a href="#precos-condominio" class="{CHIP}">Preços</a>\n                  <a href="#perguntas-frequentes" class="{CHIP}">FAQ</a>'
     topo = f"""
               <dl class="mt-5 grid grid-cols-2 gap-2.5 sm:mt-6 sm:grid-cols-4 sm:gap-3" aria-label="{cfg['aria_kpis']}">{kpis(cfg['kpis'])}
               </dl>
@@ -403,8 +447,13 @@ def aplicar(arquivo, cfg):
     blocos = re.findall(r"            <section\b.*?\n            </section>\n", miolo, re.S)
     assert re.sub(r"\s", "", "".join(blocos)) == re.sub(r"\s", "", miolo), "conteúdo fora das seções"
     por_id = {re.search(r'aria-labelledby="([^"]+)"', x).group(1): x for x in blocos}
-    assert sorted(cfg["ordem"]) == sorted(por_id), (sorted(por_id), sorted(cfg["ordem"]))
-    pg.s = pg.s[:ini] + "\n" + "\n".join(por_id[k] for k in cfg["ordem"]) + pg.s[fim:]
+    ordem = list(cfg["ordem"])
+    for extra in ("cluster-heading", "autor-heading"):
+        if extra in por_id and extra not in ordem:
+            pos = ordem.index("conclusao-heading") if "conclusao-heading" in ordem else len(ordem)
+            ordem.insert(pos, extra)
+    assert sorted(ordem) == sorted(por_id), (sorted(por_id), sorted(ordem))
+    pg.s = pg.s[:ini] + "\n" + "\n".join(por_id[k] for k in ordem) + pg.s[fim:]
 
     # Script de interação
     js = JS.replace('const legenda = document.getElementById("mapa-legenda");', 'const legenda = document.getElementById("mapa-legenda");')

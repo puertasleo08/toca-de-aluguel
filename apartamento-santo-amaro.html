@@ -43,55 +43,7 @@
       href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <script
-      defer
-      src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"
-    ></script>
-    <style type="text/tailwindcss">
-      @theme {
-        --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-        --color-brand-navy: #0b1f3a;
-        --color-brand-navy-deep: #071628;
-        --color-brand-navy-soft: #132a4a;
-        --color-brand-orange: #f97316;
-        --color-brand-orange-hot: #ea580c;
-        --color-brand-sand: #f4f7fb;
-        --color-brand-mist: #e8eef6;
-      }
-
-      @keyframes crescer {
-        from {
-          transform: scaleX(0);
-        }
-        to {
-          transform: scaleX(1);
-        }
-      }
-
-      @keyframes brilho-laranja {
-        0%,
-        100% {
-          box-shadow: 0 0 22px -8px rgba(249, 115, 22, 0.22);
-        }
-        50% {
-          box-shadow: 0 0 30px -4px rgba(249, 115, 22, 0.4);
-        }
-      }
-
-      @keyframes brilho-whatsapp {
-        0%,
-        100% {
-          box-shadow: 0 10px 28px -10px rgba(37, 211, 102, 0.75), 0 0 0 0 rgba(37, 211, 102, 0.45);
-        }
-        50% {
-          box-shadow: 0 12px 34px -8px rgba(37, 211, 102, 0.85), 0 0 0 7px rgba(37, 211, 102, 0);
-        }
-      }
-
-      details > summary::-webkit-details-marker {
-        display: none;
-      }
-    </style>
+    <link rel="stylesheet" href="./assets/styles.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -150,6 +102,19 @@
             }
           },
           {
+            "@type": "Person",
+            "@id": "https://www.tocadealuguel.com.br/#author-leonardo-puertas",
+            "name": "Leonardo Puertas",
+            "jobTitle": "Fundador e Pesquisador de Mercado Imobiliário",
+            "url": "https://www.tocadealuguel.com.br/sobre-o-autor",
+            "sameAs": [
+              "https://www.linkedin.com/in/leonardo-puertas-033545444/"
+            ],
+            "worksFor": {
+              "@id": "https://www.tocadealuguel.com.br/#organization"
+            }
+          },
+          {
             "@type": "BreadcrumbList",
             "@id": "https://www.tocadealuguel.com.br/apartamento-santo-amaro#breadcrumb",
             "itemListElement": [
@@ -174,10 +139,10 @@
             "description": "Guia de mercado com preço mediano, metro quadrado, condomínio, bairros e comodidades dos apartamentos à venda e para alugar em Santo Amaro, São Paulo.",
             "image": "https://www.tocadealuguel.com.br/assets/REVIEW/SANTO-AMARO/catedral-santo-amaro.webp",
             "datePublished": "2026-10-30T08:00:00-03:00",
-            "dateModified": "2026-10-30T20:00:00-03:00",
+            "dateModified": "2026-11-12T10:10:00-03:00",
             "inLanguage": "pt-BR",
             "author": {
-              "@id": "https://www.tocadealuguel.com.br/#organization"
+              "@id": "https://www.tocadealuguel.com.br/#author-leonardo-puertas"
             },
             "publisher": {
               "@id": "https://www.tocadealuguel.com.br/#organization"
@@ -193,7 +158,65 @@
                 "@type": "City",
                 "name": "São Paulo"
               }
+            },
+            "citation": [
+              {
+                "@type": "CreativeWork",
+                "name": "Secretaria Municipal da Fazenda de SP — ITBI-IV",
+                "url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/fazenda/servicos/itbi/"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "IBGE Cidades — São Paulo (SP)",
+                "url": "https://cidades.ibge.gov.br/"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Sistema COFECI / CRECI",
+                "url": "https://www.cofeci.gov.br/"
+              }
+            ],
+            "mainEntity": {
+              "@id": "https://www.tocadealuguel.com.br/apartamento-santo-amaro#bairros"
             }
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://www.tocadealuguel.com.br/apartamento-santo-amaro#bairros",
+            "name": "Bairros da região de Santo Amaro e mediana de preços à venda",
+            "numberOfItems": 5,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Santo Amaro",
+                "description": "8.743 à venda · VivaReal — R$ 640 mil · R$ 11,2 mil/m²"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Campo Belo",
+                "description": "9.852 à venda · VivaReal — R$ 889 mil · R$ 13,1 mil/m²"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Chácara Santo Antônio",
+                "description": "394 à venda · QuintoAndar — R$ 900 mil · R$ 14,1 mil/m²"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Granja Julieta",
+                "description": "863 à venda · VivaReal — R$ 1,28 mi · R$ 12,8 mil/m²"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Alto da Boa Vista",
+                "description": "2.388 à venda · VivaReal — R$ 1,34 mi · R$ 10,7 mil/m²"
+              }
+            ]
           },
           {
             "@type": "FAQPage",
@@ -337,35 +360,47 @@
             </button>
             <div
               id="menu-alugar"
-              class="invisible absolute left-1/2 top-full z-50 w-[24rem] -translate-x-1/2 translate-y-1 pt-3 opacity-0 transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-data-[open]:visible group-data-[open]:translate-y-0 group-data-[open]:opacity-100"
+              class="invisible absolute left-1/2 top-full z-50 w-[29rem] -translate-x-1/2 translate-y-1 pt-3 opacity-0 transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-data-[open]:visible group-data-[open]:translate-y-0 group-data-[open]:opacity-100"
             >
-              <div class="grid grid-cols-2 gap-6 rounded-2xl border border-white/60 bg-white/90 p-4 shadow-lg backdrop-blur-xl">
-                <div>
-                  <p class="px-2 text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">Cidade</p>
-                  <ul class="mt-2 space-y-0.5" role="list">
-                    <li>
-                      <a href="/apartamentos-porto-alegre" class="block rounded-lg px-2 py-1.5 text-sm text-slate-700 transition-colors hover:bg-brand-sand hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Porto Alegre</a>
-                    </li>
-                    <li>
-                      <a href="/apartamentos-curitiba" class="block rounded-lg px-2 py-1.5 text-sm text-slate-700 transition-colors hover:bg-brand-sand hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Curitiba</a>
-                    </li>
-                    <li>
-                      <a href="/casas-ubatuba" class="block rounded-lg px-2 py-1.5 text-sm text-slate-700 transition-colors hover:bg-brand-sand hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Ubatuba</a>
-                    </li>
-                    <li>
-                      <a href="/coberturas-rio-de-janeiro" class="block rounded-lg px-2 py-1.5 text-sm text-slate-700 transition-colors hover:bg-brand-sand hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Rio de Janeiro</a>
-                    </li>
-                    <li>
-                      <a href="/casas-alphaville-fortaleza" class="block rounded-lg px-2 py-1.5 text-sm text-slate-700 transition-colors hover:bg-brand-sand hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Fortaleza (Alphaville)</a>
-                    </li>
-                    <li>
-                      <a href="/apartamento-santo-amaro" class="block rounded-lg px-2 py-1.5 text-sm text-slate-700 transition-colors hover:bg-brand-sand hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">São Paulo (Santo Amaro)</a>
-                    </li>
-                  </ul>
+              <div class="grid grid-cols-12 gap-5 rounded-2xl border border-white/60 bg-white/95 p-4 shadow-lg backdrop-blur-xl">
+                <div class="col-span-7 space-y-3">
+                  <div>
+                    <p class="px-2 text-[11px] font-bold uppercase tracking-[0.14em] text-slate-400">Locação Mensal (Sul)</p>
+                    <ul class="mt-1 space-y-0.5" role="list">
+                      <li>
+                        <a href="/apartamentos-porto-alegre" class="block rounded-lg px-2 py-1.5 text-sm text-slate-700 transition-colors hover:bg-brand-sand hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Porto Alegre (RS)</a>
+                      </li>
+                      <li>
+                        <a href="/apartamentos-curitiba" class="block rounded-lg px-2 py-1.5 text-sm text-slate-700 transition-colors hover:bg-brand-sand hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Curitiba (PR)</a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="border-t border-slate-100 pt-2.5">
+                    <p class="px-2 text-[11px] font-bold uppercase tracking-[0.14em] text-slate-400">Temporada (Litoral SP)</p>
+                    <ul class="mt-1 space-y-0.5" role="list">
+                      <li>
+                        <a href="/casas-ubatuba" class="block rounded-lg px-2 py-1.5 text-sm text-slate-700 transition-colors hover:bg-brand-sand hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Ubatuba (SP)</a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="border-t border-slate-100 pt-2.5">
+                    <p class="px-2 text-[11px] font-bold uppercase tracking-[0.14em] text-slate-400">Compra e Alto Padrão</p>
+                    <ul class="mt-1 space-y-0.5" role="list">
+                      <li>
+                        <a href="/apartamento-santo-amaro" class="block rounded-lg px-2 py-1.5 text-sm text-slate-700 transition-colors hover:bg-brand-sand hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Santo Amaro (São Paulo, SP)</a>
+                      </li>
+                      <li>
+                        <a href="/coberturas-rio-de-janeiro" class="block rounded-lg px-2 py-1.5 text-sm text-slate-700 transition-colors hover:bg-brand-sand hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Rio de Janeiro (Coberturas)</a>
+                      </li>
+                      <li>
+                        <a href="/casas-alphaville-fortaleza" class="block rounded-lg px-2 py-1.5 text-sm text-slate-700 transition-colors hover:bg-brand-sand hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Fortaleza (Alphaville)</a>
+                      </li>
+                    </ul>
+                  </div>
                 </div>
-                <div>
-                  <p class="px-2 text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">Tipo de imóvel</p>
-                  <ul class="mt-2 space-y-0.5" role="list">
+                <div class="col-span-5 border-l border-slate-100 pl-4">
+                  <p class="px-2 text-[11px] font-bold uppercase tracking-[0.14em] text-slate-400">Tipo de imóvel</p>
+                  <ul class="mt-1.5 space-y-0.5" role="list">
                     <li>
                       <a href="/#apartamentos" class="block rounded-lg px-2 py-1.5 text-sm text-slate-700 transition-colors hover:bg-brand-sand hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Apartamentos para alugar</a>
                     </li>
@@ -379,6 +414,9 @@
           </li>
           <li>
             <a href="/#casas-para-alugar" class="text-sm font-semibold tracking-tight text-blue-950 transition-colors hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Comprar</a>
+          </li>
+          <li>
+            <a href="/blog" class="text-sm font-semibold tracking-tight text-blue-950 transition-colors hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Blog</a>
           </li>
           <li>
             <a href="/anunciar" class="text-sm font-semibold tracking-tight text-blue-950 transition-colors hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Anunciar</a>
@@ -452,64 +490,76 @@
             data-search-list
           ></ul>
         </div>
-          <div>
-            <p class="text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">Alugar por cidade</p>
-            <ul class="mt-3 grid gap-2 sm:grid-cols-2" role="list">
-              <li>
-                <a href="/apartamentos-porto-alegre" class="flex items-center justify-between gap-3 rounded-xl border border-slate-200/70 bg-white px-4 py-3.5 transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">
-                  <span>
-                    <span class="block text-base font-semibold text-blue-950">Porto Alegre</span>
-                    <span class="block text-xs text-slate-500">Apartamentos · RS</span>
-                  </span>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 text-brand-orange" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
-                </a>
-              </li>
-              <li>
-                <a href="/apartamentos-curitiba" class="flex items-center justify-between gap-3 rounded-xl border border-slate-200/70 bg-white px-4 py-3.5 transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">
-                  <span>
-                    <span class="block text-base font-semibold text-blue-950">Curitiba</span>
-                    <span class="block text-xs text-slate-500">Apartamentos · PR</span>
-                  </span>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 text-brand-orange" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
-                </a>
-              </li>
-              <li>
-                <a href="/casas-ubatuba" class="flex items-center justify-between gap-3 rounded-xl border border-slate-200/70 bg-white px-4 py-3.5 transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">
-                  <span>
-                    <span class="block text-base font-semibold text-blue-950">Ubatuba</span>
-                    <span class="block text-xs text-slate-500">Casas de temporada · SP</span>
-                  </span>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 text-brand-orange" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
-                </a>
-              </li>
-              <li>
-                <a href="/coberturas-rio-de-janeiro" class="flex items-center justify-between gap-3 rounded-xl border border-slate-200/70 bg-white px-4 py-3.5 transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">
-                  <span>
-                    <span class="block text-base font-semibold text-blue-950">Rio de Janeiro</span>
-                    <span class="block text-xs text-slate-500">Coberturas · RJ</span>
-                  </span>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 text-brand-orange" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
-                </a>
-              </li>
-              <li>
-                <a href="/casas-alphaville-fortaleza" class="flex items-center justify-between gap-3 rounded-xl border border-slate-200/70 bg-white px-4 py-3.5 transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">
-                  <span>
-                    <span class="block text-base font-semibold text-blue-950">Fortaleza (Alphaville)</span>
-                    <span class="block text-xs text-slate-500">Casas de alto padrão · CE</span>
-                  </span>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 text-brand-orange" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
-                </a>
-              </li>
-              <li>
-                <a href="/apartamento-santo-amaro" class="flex items-center justify-between gap-3 rounded-xl border border-slate-200/70 bg-white px-4 py-3.5 transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">
-                  <span>
-                    <span class="block text-base font-semibold text-blue-950">São Paulo (Santo Amaro)</span>
-                    <span class="block text-xs text-slate-500">Apartamentos à venda · SP</span>
-                  </span>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 text-brand-orange" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
-                </a>
-              </li>
-            </ul>
+          <div class="space-y-4">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">Locação Mensal · Capitais do Sul</p>
+              <ul class="mt-2 grid gap-2 sm:grid-cols-2" role="list">
+                <li>
+                  <a href="/apartamentos-porto-alegre" class="flex items-center justify-between gap-3 rounded-xl border border-slate-200/70 bg-white px-4 py-3.5 transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">
+                    <span>
+                      <span class="block text-base font-semibold text-blue-950">Porto Alegre</span>
+                      <span class="block text-xs text-slate-500">Aluguel mensal · RS</span>
+                    </span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 text-brand-orange" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="/apartamentos-curitiba" class="flex items-center justify-between gap-3 rounded-xl border border-slate-200/70 bg-white px-4 py-3.5 transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">
+                    <span>
+                      <span class="block text-base font-semibold text-blue-950">Curitiba</span>
+                      <span class="block text-xs text-slate-500">Aluguel mensal · PR</span>
+                    </span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 text-brand-orange" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">Temporada · Litoral SP</p>
+              <ul class="mt-2 grid gap-2 sm:grid-cols-2" role="list">
+                <li>
+                  <a href="/casas-ubatuba" class="flex items-center justify-between gap-3 rounded-xl border border-slate-200/70 bg-white px-4 py-3.5 transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">
+                    <span>
+                      <span class="block text-base font-semibold text-blue-950">Ubatuba</span>
+                      <span class="block text-xs text-slate-500">Casas de temporada · SP</span>
+                    </span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 text-brand-orange" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">Compra e Alto Padrão</p>
+              <ul class="mt-2 grid gap-2 sm:grid-cols-2" role="list">
+                <li>
+                  <a href="/apartamento-santo-amaro" class="flex items-center justify-between gap-3 rounded-xl border border-slate-200/70 bg-white px-4 py-3.5 transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">
+                    <span>
+                      <span class="block text-base font-semibold text-blue-950">São Paulo (Santo Amaro)</span>
+                      <span class="block text-xs text-slate-500">Apartamentos à venda · SP</span>
+                    </span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 text-brand-orange" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="/coberturas-rio-de-janeiro" class="flex items-center justify-between gap-3 rounded-xl border border-slate-200/70 bg-white px-4 py-3.5 transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">
+                    <span>
+                      <span class="block text-base font-semibold text-blue-950">Rio de Janeiro</span>
+                      <span class="block text-xs text-slate-500">Coberturas de alto padrão · RJ</span>
+                    </span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 text-brand-orange" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="/casas-alphaville-fortaleza" class="flex items-center justify-between gap-3 rounded-xl border border-slate-200/70 bg-white px-4 py-3.5 transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">
+                    <span>
+                      <span class="block text-base font-semibold text-blue-950">Fortaleza (Alphaville)</span>
+                      <span class="block text-xs text-slate-500">Casas de alto padrão · CE</span>
+                    </span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 text-brand-orange" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
           </div>
           <div>
             <p class="text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">Tipo de imóvel</p>
@@ -524,6 +574,7 @@
           </div>
           <div class="flex gap-6 border-t border-slate-200/70 pt-4">
             <a href="/#casas-para-alugar" class="text-sm font-semibold tracking-tight text-blue-950 transition-colors hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Comprar</a>
+            <a href="/blog" class="text-sm font-semibold tracking-tight text-blue-950 transition-colors hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Blog</a>
             <a href="/anunciar" class="text-sm font-semibold tracking-tight text-blue-950 transition-colors hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2">Anunciar</a>
           </div>
         </div>
@@ -557,10 +608,17 @@
           <article class="min-w-0 space-y-12 lg:col-span-8">
             <header>
               <p
-                class="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-brand-orange"
+                class="mb-1 text-xs font-semibold uppercase tracking-[0.18em] text-brand-orange"
               >
                 Guia de mercado · Santo Amaro, Zona Sul de São Paulo
               </p>
+              <div class="mb-3 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-slate-500">
+                <span>Por <a href="/sobre-o-autor" class="inline-flex min-h-10 items-center font-semibold text-blue-950 underline decoration-brand-orange/40 underline-offset-2 transition-colors hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange">Leonardo Puertas</a></span>
+                <span aria-hidden="true">·</span>
+                <span>Atualizado em <time datetime="2026-11-12">novembro de 2026</time></span>
+                <span aria-hidden="true">·</span>
+                <a href="#metodologia-fontes" class="inline-flex min-h-10 items-center font-medium text-slate-600 underline decoration-slate-300 underline-offset-2 transition-colors hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange">Metodologia verificada</a>
+              </div>
               <h1
                 class="text-[1.6rem] font-extrabold leading-[1.12] tracking-[-0.035em] text-blue-950 sm:text-5xl sm:leading-[1.08]"
               >
@@ -609,6 +667,8 @@
                   <a href="#destaques" data-atalho="extra:pets" class="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full border border-blue-950/12 bg-white/80 px-4 py-2 text-sm font-semibold text-blue-950 transition-all hover:border-brand-orange/50 hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2 active:scale-95">Aceita pets</a>
                   <a href="#bairros-vizinhos" class="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full border border-blue-950/12 bg-white/80 px-4 py-2 text-sm font-semibold text-blue-950 transition-all hover:border-brand-orange/50 hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2 active:scale-95">Bairros</a>
                   <a href="#mapa-cidade" class="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full border border-blue-950/12 bg-white/80 px-4 py-2 text-sm font-semibold text-blue-950 transition-all hover:border-brand-orange/50 hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2 active:scale-95">Mapa</a>
+                  <a href="#precos-condominio" class="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full border border-blue-950/12 bg-white/80 px-4 py-2 text-sm font-semibold text-blue-950 transition-all hover:border-brand-orange/50 hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2 active:scale-95">Preços</a>
+                  <a href="#perguntas-frequentes" class="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full border border-blue-950/12 bg-white/80 px-4 py-2 text-sm font-semibold text-blue-950 transition-all hover:border-brand-orange/50 hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2 active:scale-95">FAQ</a>
                 </div>
               </nav>
 
@@ -1051,9 +1111,9 @@
               </p>
             </section>
 
-            <section
+            <section id="resumo-mercado"
               aria-labelledby="resumo-heading"
-              class="rounded-2xl border border-white/50 bg-white/60 p-6 shadow-sm backdrop-blur-md sm:p-8"
+              class="scroll-mt-32 rounded-2xl border border-white/50 bg-white/60 p-6 shadow-sm backdrop-blur-md sm:p-8"
             >
               <div class="flex items-center gap-3">
                 <span
@@ -1096,7 +1156,7 @@
               </ul>
             </section>
 
-            <section aria-labelledby="precos-heading" class="space-y-6">
+            <section id="precos-condominio" aria-labelledby="precos-heading" class="scroll-mt-32 space-y-6">
               <h2
                 id="precos-heading"
                 class="text-2xl font-extrabold tracking-[-0.03em] text-blue-950 sm:text-3xl"
@@ -1296,15 +1356,16 @@
                   209 m² entre R$ 1,23 milhão e R$ 1,8 milhão.
                 </p>
               </div>
-              <p class="text-xs leading-relaxed text-slate-500">
-                Metodologia: levantamento da Toca de Aluguel em 30 de outubro de
-                2026 com anúncios públicos de apartamentos à venda — 27 anúncios
-                únicos da busca do VivaReal por Santo Amaro (8.743 no total), mais
-                20 da página 3 para banheiros e suítes, e 21
-                anúncios da busca do QuintoAndar no bairro (106 no total), que
-                prioriza imóveis compactos. Valores de referência; preço final e
-                condições são confirmados pelo corretor responsável.
-              </p>
+              <div id="metodologia-fontes" class="scroll-mt-32 space-y-2 rounded-2xl border border-slate-200/80 bg-white/75 p-4 text-xs leading-relaxed text-slate-600 backdrop-blur-sm">
+                <p>
+                  Metodologia: levantamento da Toca de Aluguel em 30 de outubro de 2026 com anúncios públicos de apartamentos à venda — 27 anúncios únicos da busca do VivaReal por Santo Amaro (8.743 no total), mais 20 da página 3 para banheiros e suítes, e 21 anúncios da busca do QuintoAndar no bairro (106 no total), que prioriza imóveis compactos. Valores de referência; preço final e condições são confirmados pelo corretor responsável.
+                </p>
+                <p class="border-t border-slate-200/70 pt-2 text-slate-600">
+                  <strong class="font-semibold text-blue-950">Fontes oficiais e referências:</strong>
+                  Referências oficiais para compra e venda de imóveis (imposto de transmissão ITBI-IV, dados municipais e corretores credenciados):<br />
+                  <a href="https://www.prefeitura.sp.gov.br/cidade/secretarias/fazenda/servicos/itbi/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-10 items-center font-semibold text-blue-950 underline decoration-brand-orange/40 underline-offset-4 transition-colors hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange">Secretaria Municipal da Fazenda de SP — ITBI-IV</a> <span aria-hidden="true" class="px-1 text-slate-300">·</span> <a href="https://cidades.ibge.gov.br/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-10 items-center font-semibold text-blue-950 underline decoration-brand-orange/40 underline-offset-4 transition-colors hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange">IBGE Cidades — São Paulo (SP)</a> <span aria-hidden="true" class="px-1 text-slate-300">·</span> <a href="https://www.cofeci.gov.br/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-10 items-center font-semibold text-blue-950 underline decoration-brand-orange/40 underline-offset-4 transition-colors hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange">Sistema COFECI / CRECI</a>
+                </p>
+              </div>
             </section>
 
             <section id="bairros-vizinhos" aria-labelledby="vizinhos-heading" class="scroll-mt-32 space-y-6">
@@ -1394,7 +1455,7 @@
               </p>
             </section>
 
-            <section aria-labelledby="bairros-heading" class="space-y-6">
+            <section id="bairros-oferta" aria-labelledby="bairros-heading" class="scroll-mt-32 space-y-6">
               <h2
                 id="bairros-heading"
                 class="text-2xl font-extrabold tracking-[-0.03em] text-blue-950 sm:text-3xl"
@@ -1555,7 +1616,7 @@
               </div>
             </section>
 
-            <section aria-labelledby="video-heading" class="space-y-6">
+            <section id="video-cidade" aria-labelledby="video-heading" class="scroll-mt-32 space-y-6">
               <h2
                 id="video-heading"
                 class="text-2xl font-extrabold tracking-[-0.03em] text-blue-950 sm:text-3xl"
@@ -1569,7 +1630,7 @@
                   <iframe
                     width="560"
                     height="315"
-                    src="https://www.youtube.com/embed/i07W9cXBIK8?si=cb1pyAcGWgplYdQ6"
+                    src="https://www.youtube-nocookie.com/embed/i07W9cXBIK8?si=cb1pyAcGWgplYdQ6"
                     title="YouTube video player"
                     frameborder="0"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -1588,7 +1649,7 @@
               </div>
             </section>
 
-            <section aria-labelledby="comodidades-heading" class="space-y-6">
+            <section id="comodidades" aria-labelledby="comodidades-heading" class="scroll-mt-32 space-y-6">
               <h2
                 id="comodidades-heading"
                 class="text-2xl font-extrabold tracking-[-0.03em] text-blue-950 sm:text-3xl"
@@ -1680,7 +1741,7 @@
               </p>
             </section>
 
-            <section aria-labelledby="como-comprar-heading" class="space-y-6">
+            <section id="como-comprar" aria-labelledby="como-comprar-heading" class="scroll-mt-32 space-y-6">
               <h2
                 id="como-comprar-heading"
                 class="text-2xl font-extrabold tracking-[-0.03em] text-blue-950 sm:text-3xl"
@@ -1742,7 +1803,7 @@
               </ol>
             </section>
 
-            <section aria-labelledby="faq-heading" class="space-y-6">
+            <section id="perguntas-frequentes" aria-labelledby="faq-heading" class="scroll-mt-32 space-y-6">
               <h2
                 id="faq-heading"
                 class="text-2xl font-extrabold tracking-[-0.03em] text-blue-950 sm:text-3xl"
@@ -1831,9 +1892,101 @@
               </div>
             </section>
 
-            <section
+            <section id="compare-mercados" aria-labelledby="cluster-heading" class="scroll-mt-32 space-y-5">
+              <h2 id="cluster-heading" class="text-2xl font-extrabold tracking-[-0.03em] text-blue-950 sm:text-3xl">
+                Leia também: compare outros mercados
+              </h2>
+              <p class="text-sm leading-relaxed text-slate-600 sm:text-base">
+                A partir da Zona Sul da capital paulista, reunimos análises que conectam o estado de São Paulo entre moradia urbana e lazer no litoral, além de comparações diretas no segmento de compra e investimento patrimonial.
+              </p>
+              <ul class="grid gap-4 sm:grid-cols-2" role="list">
+                <li class="min-w-0">
+                  <a
+                    href="/casas-ubatuba"
+                    class="group flex min-h-12 h-full flex-col justify-between rounded-2xl border border-white/60 bg-white/75 p-5 shadow-sm backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-orange/60 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2"
+                  >
+                    <div>
+                      <span class="inline-block rounded-full bg-orange-50 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-brand-orange-hot">Conexão SP · Temporada no Litoral Norte</span>
+                      <p class="mt-2.5 text-base font-bold tracking-[-0.02em] text-blue-950 underline decoration-brand-orange/40 underline-offset-4 group-hover:text-brand-orange">Casas para alugar por temporada em Ubatuba (Litoral Norte de SP)</p>
+                      <p class="mt-2 text-sm leading-relaxed text-slate-600">Contraste a vida urbana na capital paulista com o mercado de diárias e casas de temporada nas praias de Maranduba, Toninhas, Lázaro e Praia Grande.</p>
+                    </div>
+                  </a>
+                </li>
+                <li class="min-w-0">
+                  <a
+                    href="/coberturas-rio-de-janeiro"
+                    class="group flex min-h-12 h-full flex-col justify-between rounded-2xl border border-white/60 bg-white/75 p-5 shadow-sm backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-orange/60 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2"
+                  >
+                    <div>
+                      <span class="inline-block rounded-full bg-orange-50 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-brand-orange-hot">Compra e Alto Padrão · RJ</span>
+                      <p class="mt-2.5 text-base font-bold tracking-[-0.02em] text-blue-950 underline decoration-brand-orange/40 underline-offset-4 group-hover:text-brand-orange">Coberturas à venda no Rio de Janeiro: preços e bairros</p>
+                      <p class="mt-2 text-sm leading-relaxed text-slate-600">Para quem compara compra de imóveis e investimento patrimonial entre capitais do Sudeste, confira a mediana de preços do Leblon à Barra da Tijuca.</p>
+                    </div>
+                  </a>
+                </li>
+                <li class="min-w-0">
+                  <a
+                    href="/casas-alphaville-fortaleza"
+                    class="group flex min-h-12 h-full flex-col justify-between rounded-2xl border border-white/60 bg-white/75 p-5 shadow-sm backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-orange/60 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2"
+                  >
+                    <div>
+                      <span class="inline-block rounded-full bg-orange-50 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-brand-orange-hot">Compra e Alto Padrão · CE</span>
+                      <p class="mt-2.5 text-base font-bold tracking-[-0.02em] text-blue-950 underline decoration-brand-orange/40 underline-offset-4 group-hover:text-brand-orange">Casas à venda em Alphaville Fortaleza: valores e lotes</p>
+                      <p class="mt-2 text-sm leading-relaxed text-slate-600">Explore outro polo de aquisição patrimonial em condomínio fechado de alto padrão, com clube privado e casas de 4 e 5 suítes na Região Metropolitana de Fortaleza.</p>
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </section>
+
+            <section id="sobre-autor-box" aria-labelledby="autor-heading" class="scroll-mt-32">
+              <h2 id="autor-heading" class="sr-only">Sobre o autor desta análise</h2>
+              <div class="rounded-2xl border border-white/60 bg-white/80 p-5 shadow-sm backdrop-blur-md">
+                <div class="flex flex-col gap-4 sm:flex-row sm:items-start">
+                  <img
+                    src="./assets/autor-leonardo-puertas.webp"
+                    alt="Leonardo Puertas, pesquisador de mercado e fundador da Toca de Aluguel"
+                    width="599"
+                    height="800"
+                    class="h-20 w-16 shrink-0 rounded-2xl object-cover object-top ring-2 ring-brand-orange/25"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <div class="min-w-0 flex-1 space-y-2">
+                    <div>
+                      <p class="text-base font-extrabold tracking-[-0.02em] text-blue-950">Leonardo Puertas</p>
+                      <p class="text-xs font-semibold uppercase tracking-[0.12em] text-brand-orange-hot">Pesquisador de Mercado &amp; Fundador da Toca de Aluguel</p>
+                    </div>
+                    <p class="text-sm leading-relaxed text-slate-600">
+                      Criador da metodologia de dados da Toca de Aluguel e fundador do portal Tudo de Melhor. Os guias utilizam amostras públicas de grandes portais, mediana estatística para eliminar distorções de extremos, cruzamento de condomínio e IPTU e validação com corretores credenciados no CRECI.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-x-5 gap-y-1 pt-1 text-sm">
+                      <a
+                        href="/sobre-o-autor"
+                        class="inline-flex min-h-10 items-center font-semibold text-blue-950 underline decoration-brand-orange/50 underline-offset-4 transition-colors hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2"
+                      >
+                        Ver biografia e metodologia de Leonardo Puertas
+                      </a>
+                      <a
+                        href="https://www.linkedin.com/in/leonardo-puertas-033545444/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex min-h-10 items-center gap-1.5 font-semibold text-slate-600 transition-colors hover:text-blue-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2"
+                      >
+                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                          <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                        </svg>
+                        LinkedIn oficial
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section id="conclusao"
               aria-labelledby="conclusao-heading"
-              class="rounded-3xl bg-blue-950 p-8 text-slate-300 shadow-[0_32px_64px_-24px_rgba(11,31,58,0.5)] sm:p-10"
+              class="scroll-mt-32 rounded-3xl bg-blue-950 p-8 text-slate-300 shadow-[0_32px_64px_-24px_rgba(11,31,58,0.5)] sm:p-10"
             >
               <h2
                 id="conclusao-heading"
@@ -1949,11 +2102,11 @@
         </div>
 
         <div class="md:col-span-2">
-          <h2
+          <p
             class="text-xs font-semibold uppercase tracking-[0.14em] text-white"
           >
             Navegação
-          </h2>
+          </p>
           <ul class="mt-4 space-y-2.5 text-sm" role="list">
             <li>
               <a
@@ -1989,11 +2142,11 @@
         </div>
 
         <div class="md:col-span-3">
-          <h2
+          <p
             class="text-xs font-semibold uppercase tracking-[0.14em] text-white"
           >
             Imóveis por Cidade
-          </h2>
+          </p>
           <ul class="mt-4 space-y-2.5 text-sm" role="list">
             <li>
               <a
@@ -2041,17 +2194,31 @@
         </div>
 
         <div class="md:col-span-3">
-          <h2
+          <p
             class="text-xs font-semibold uppercase tracking-[0.14em] text-white"
           >
             Institucional
-          </h2>
+          </p>
           <ul class="mt-4 space-y-2.5 text-sm" role="list">
             <li>
               <a
                 href="/sobre-nos"
                 class="transition-colors hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
                 >Sobre Nós</a
+              >
+            </li>
+            <li>
+              <a
+                href="/sobre-o-autor"
+                class="transition-colors hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
+                >Sobre o Autor</a
+              >
+            </li>
+            <li>
+              <a
+                href="/blog"
+                class="transition-colors hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
+                >Blog</a
               >
             </li>
             <li>
@@ -2095,6 +2262,11 @@
               href="/sobre-nos"
               class="transition-colors hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
               >Sobre Nós</a
+            >
+            <a
+              href="/sobre-o-autor"
+              class="transition-colors hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
+              >Sobre o Autor</a
             >
             <a
               href="/contato"
