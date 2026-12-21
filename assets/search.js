@@ -175,6 +175,36 @@
       tags: "amortizar financiamento reduzir prazo parcela prestacao liquidacao antecipada fgts saldo devedor juros price",
     },
     {
+      nome: "O condomínio pode proibir animais de estimação no apartamento?",
+      url: "/blog/condominio-pode-proibir-pets-animais-apartamento",
+      detalhe: "Entenda quando o condomínio pode restringir pets, quais regras se aplicam às áreas comuns e o que verificar antes de alugar.",
+      tags: "animais de estimação cachorro gato pet proibição convenção guia elevador multa",
+    },
+    {
+      nome: "Lei do silêncio em condomínio: qual é o horário e como reclamar?",
+      url: "/blog/lei-do-silencio-em-condominio-horarios-e-regras",
+      detalhe: "Veja como conferir o horário de silêncio, distinguir barulhos de rotina e formalizar uma reclamação por ruído em condomínio.",
+      tags: "lei do silêncio horário sossego barulho vizinho obra reforma música festa perturbação",
+    },
+    {
+      nome: "Vaga de garagem em condomínio: regras de uso, aluguel e sorteio",
+      url: "/blog/vaga-de-garagem-em-condominio-regras-aluguel-sorteio",
+      detalhe: "Saiba como identificar o tipo de vaga de garagem, conferir se cabe no contrato e entender quando o aluguel a terceiros é permitido.",
+      tags: "vaga garagem condomínio privativa autônoma vinculada rotativa sorteio aluguel matrícula pcd",
+    },
+    {
+      nome: "O que está incluso na taxa de condomínio? Como auditar o boleto",
+      url: "/blog/o-que-esta-incluso-na-taxa-de-condominio-como-auditar",
+      detalhe: "Entenda o que entra no condomínio, como separar despesas ordinárias e extraordinárias e quais documentos pedir para conferir o boleto.",
+      tags: "taxa de condomínio boleto despesas ordinárias extraordinárias fundo reserva rateio fração água gás",
+    },
+    {
+      nome: "Apartamento mobiliado ou sem mobília: qual vale mais a pena alugar?",
+      url: "/blog/apartamento-mobiliado-ou-sem-mobilia-qual-alugar",
+      detalhe: "Compare aluguel mobiliado e sem mobília em 6, 12 e 24 meses, calcule o ponto de equilíbrio e confira o inventário antes da mudança.",
+      tags: "aluguel apartamento mobiliado sem mobília semimobiliado móveis eletrodomésticos vistoria mudança",
+    },
+    {
       nome: "Documentos para comprar apartamento financiado ou à vista",
       url: "/blog/documentos-para-comprar-apartamento-financiado",
       detalhe: "Checklist completo · Matrícula, certidões negativas, renda e FGTS",
