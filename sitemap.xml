@@ -26,19 +26,19 @@
   </url>
   <url>
     <loc>https://www.tocadealuguel.com.br/coberturas-rio-de-janeiro</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.tocadealuguel.com.br/casas-alphaville-fortaleza</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.tocadealuguel.com.br/apartamento-santo-amaro</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -80,7 +80,7 @@
   </url>
   <url>
     <loc>https://www.tocadealuguel.com.br/blog</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -231,6 +231,36 @@
   <url>
     <loc>https://www.tocadealuguel.com.br/blog/vantagens-de-morar-em-condominio-fechado-alphaville</loc>
     <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tocadealuguel.com.br/blog/sac-ou-price-financiamento-imobiliario</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tocadealuguel.com.br/blog/quanto-preciso-de-entrada-para-financiar-imovel</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tocadealuguel.com.br/blog/alugar-ou-financiar-imovel-vale-a-pena</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tocadealuguel.com.br/blog/consorcio-imobiliario-vale-a-pena</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tocadealuguel.com.br/blog/amortizar-financiamento-reduzir-prazo-ou-parcela</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

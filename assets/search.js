@@ -145,6 +145,36 @@
       tags: "praias que aceitam cachorro em ubatuba casas que aceitam pets pet friendly lei municipal 1827 proibicao areia bicho geografico calcadao itagua quintal fechado",
     },
     {
+      nome: "SAC ou Price no financiamento imobiliário? Compare as parcelas e os juros",
+      url: "/blog/sac-ou-price-financiamento-imobiliario",
+      detalhe: "Compare SAC e Price em um financiamento de R$ 512 mil. Veja as parcelas, o saldo devedor e os critérios para escolher entre propostas de crédito.",
+      tags: "sac price tabela francesa sistema amortizacao constante cet juros saldo devedor parcela financiamento",
+    },
+    {
+      nome: "Quanto preciso de entrada para financiar um imóvel?",
+      url: "/blog/quanto-preciso-de-entrada-para-financiar-imovel",
+      detalhe: "Calcule a entrada do imóvel quando a avaliação do banco fica abaixo do preço e separe o dinheiro de ITBI, registro e outros custos de compra.",
+      tags: "entrada financiamento imovel percentual quota ltv avaliacao bancaria fgts itbi registro credito saldo",
+    },
+    {
+      nome: "Alugar ou financiar um imóvel? Compare o patrimônio em cinco anos",
+      url: "/blog/alugar-ou-financiar-imovel-vale-a-pena",
+      detalhe: "Simule aluguel e financiamento com o mesmo orçamento e compare o patrimônio após cinco anos, considerando entrada, juros, venda e valorização.",
+      tags: "alugar ou financiar comprar imovel custo oportunidade aluguel investimento valorizacao revenda patrimonio",
+    },
+    {
+      nome: "Consórcio imobiliário vale a pena? Entenda taxas, lance e contemplação",
+      url: "/blog/consorcio-imobiliario-vale-a-pena",
+      detalhe: "Veja o custo nominal de um consórcio imobiliário, como sorteio e lance afetam o prazo e quanto sobra da carta quando você usa lance embutido.",
+      tags: "consorcio imobiliario carta credito sorteio contemplação lance embutido taxa administracao fundo reserva reajuste",
+    },
+    {
+      nome: "Amortizar financiamento: vale mais reduzir o prazo ou a parcela?",
+      url: "/blog/amortizar-financiamento-reduzir-prazo-ou-parcela",
+      detalhe: "Compare o efeito de amortizar R$ 30 mil no financiamento para reduzir prazo ou prestação e veja como pedir a simulação ao banco.",
+      tags: "amortizar financiamento reduzir prazo parcela prestacao liquidacao antecipada fgts saldo devedor juros price",
+    },
+    {
       nome: "Documentos para comprar apartamento financiado ou à vista",
       url: "/blog/documentos-para-comprar-apartamento-financiado",
       detalhe: "Checklist completo · Matrícula, certidões negativas, renda e FGTS",
